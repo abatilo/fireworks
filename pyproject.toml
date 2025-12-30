@@ -1,0 +1,9 @@
+[project]
+name = "surprise"
+version = "1.0.0"
+description = "Terminal fireworks show"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
