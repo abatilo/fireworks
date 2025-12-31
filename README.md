@@ -34,6 +34,14 @@ cd fireworks
 
 ## Usage
 
+### Docker (Recommended)
+
+```bash
+docker run -it --rm ghcr.io/alexeldeib/fireworks
+```
+
+### From Source
+
 ```bash
 python fireworks.py
 ```
